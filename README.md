@@ -1,130 +1,75 @@
+<a href="https://bisistashrestha.com.np"><img src="assets/banner.svg" width="100%" alt="I'm Bisista Shrestha. I'm building a company in Nepal. A dotted trail climbs from a village to Everest."></a>
 
-# Hi, I'm Bisista Shrestha 👋
+I co-founded Neeyam Technologies in December 2026 and study computer science at B. M. S. College of Engineering in Bengaluru, where I graduate in 2028. I build backends and AI applications.
 
-🎓 **Computer Science & Engineering Student | AI Developer | Aspiring Researcher**
+[![Website](https://img.shields.io/badge/Website-bisistashrestha.com.np-1B5E46?style=for-the-badge)](https://bisistashrestha.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-B8294F?style=for-the-badge)](https://www.linkedin.com/in/bisista)
+[![YouTube](https://img.shields.io/badge/YouTube-EA8A3A?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCPQ6Xqh1wHLfcnjGkmPCXmw)
+[![Email](https://img.shields.io/badge/Email-5A5F97?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbisista@gmail.com)
 
-I'm a CS & Engineering student (Class of 2028) interested in building intelligent systems that solve real-world problems. My work spans backend engineering, AI-powered applications, information retrieval, and automation.
+## What I'm working on
 
-I'm particularly interested in the intersection of **AI, healthcare, computer vision, and trustworthy AI**. Beyond building applications, I want to understand the research questions behind these technologies and contribute to systems that are useful, reliable, and responsible.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://neeyamtech.com.np"><img src="assets/neeyam.webp" width="100%" alt="Drawing of a small village on green plains with mountains behind it"></a>
+      <h3>Neeyam</h3>
+      <p>Software and AI from Nepal, built with two co-founders.</p>
+      <p><a href="https://neeyamtech.com.np">Company site</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/speech.webp" width="100%" alt="The Nepali greeting namaste above a sound wave">
+      <h3>Speech AI</h3>
+      <p>Research on Nepali and indigenous languages, working toward an open dataset and a benchmark.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://lablo.vercel.app"><img src="assets/lablo.webp" width="100%" alt="Two screens from Lablo"></a>
+      <h3>Lablo</h3>
+      <p>Code, a walkthrough and viva questions for engineering lab practicals.</p>
+      <p><a href="https://lablo.vercel.app">Open Lablo</a> or <a href="https://github.com/bisistashrestha/Lablo">see the code</a></p>
+    </td>
+  </tr>
+</table>
 
-- 🔭 **Currently working on:** AI-powered compliance systems and knowledge-base retrieval.
-- 🧠 **Exploring:** LLMs, computer vision, AI agents, and applied AI research.
-- 🏥 **Long-term direction:** AI for healthcare.
-- 📚 **Research interests:** Human vs. machine symmetry detection, LLM bias, AI regulation, and LLM watermarking.
-- 💻 **Currently strengthening:** Data structures, algorithms, backend engineering, and research skills.
+## Other things I've built
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **[Yama Kaze](https://github.com/bisistashrestha/Hotel-Resort-Booking)**<br>[Live demo](https://hotel-resort-booking-66l2.vercel.app) | Resort booking with date-based room availability, automatic pricing, trip history and cancellation rules. Built during my internship at [CloudOnHire](https://github.com/CloudOnHire). | Django REST Framework, PostgreSQL, Next.js |
+| **[Albert Einstein Chatbot](https://github.com/bisistashrestha/Albert-Einstein-Chat-Bot)**<br>[Watch demo](https://youtu.be/QcEt5xwcRi4) | Answers physics, maths and philosophy questions in Einstein's style, and remembers the recent conversation. | Python, LangChain, Gemini, Gradio |
+| **[Todoist Agent](https://github.com/bisistashrestha/Todoist-Task-Manager-Agent)** | Adds and finds Todoist tasks when you ask in plain language. | Python, LangChain, Gemini, Todoist API |
+| **[Pomodoro Tools](https://github.com/bisistashrestha/Pomodoro-Tools-App)**<br>[Watch demo](https://youtu.be/JJSbInN03TY) | A desktop focus timer with a task list and notepad for each user. | Python, CustomTkinter |
 
-## 🛠️ Tech Stack
+## Questions I'm exploring
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+I'm exploring these for possible research. None of them is a finished paper yet.
 
-### Backend & APIs
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
+- **Symmetry:** how do people judge it differently from computer vision models?
+- **Bias in LLMs:** how can it be measured, compared and visualized?
+- **Watermarking:** can AI-generated content be identified reliably while staying usable and robust?
+- **Regulation:** how can AI rules balance innovation, accountability and public interest?
+- **Commercialization:** what does commercializing AI mean for society and the environment?
 
-### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Tools
 
-### AI & Automation
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Python](https://img.shields.io/badge/Python-10213A?style=flat-square&logo=python&logoColor=F4C13D)
+![C](https://img.shields.io/badge/C-10213A?style=flat-square&logo=c&logoColor=F4C13D)
+![C++](https://img.shields.io/badge/C++-10213A?style=flat-square&logo=cplusplus&logoColor=F4C13D)
+![TypeScript](https://img.shields.io/badge/TypeScript-10213A?style=flat-square&logo=typescript&logoColor=F4C13D)
+![Django](https://img.shields.io/badge/Django_REST-10213A?style=flat-square&logo=django&logoColor=F4C13D)
+![Flask](https://img.shields.io/badge/Flask-10213A?style=flat-square&logo=flask&logoColor=F4C13D)
+![Next.js](https://img.shields.io/badge/Next.js-10213A?style=flat-square&logo=nextdotjs&logoColor=F4C13D)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-10213A?style=flat-square&logo=tailwindcss&logoColor=F4C13D)
+![LangChain](https://img.shields.io/badge/LangChain-10213A?style=flat-square&logo=langchain&logoColor=F4C13D)
+![Gemini](https://img.shields.io/badge/Gemini-10213A?style=flat-square&logo=googlegemini&logoColor=F4C13D)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-10213A?style=flat-square&logo=postgresql&logoColor=F4C13D)
+![MySQL](https://img.shields.io/badge/MySQL-10213A?style=flat-square&logo=mysql&logoColor=F4C13D)
+![Supabase](https://img.shields.io/badge/Supabase-10213A?style=flat-square&logo=supabase&logoColor=F4C13D)
+![Git](https://img.shields.io/badge/Git-10213A?style=flat-square&logo=git&logoColor=F4C13D)
+![Postman](https://img.shields.io/badge/Postman-10213A?style=flat-square&logo=postman&logoColor=F4C13D)
+![Vercel](https://img.shields.io/badge/Vercel-10213A?style=flat-square&logo=vercel&logoColor=F4C13D)
+![Render](https://img.shields.io/badge/Render-10213A?style=flat-square&logo=render&logoColor=F4C13D)
 
-### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+Currently getting better at data structures and algorithms in C++.
 
----
-
-## 🚀 Projects
-
-### 🏦 Neeyam — NRB Compliance Copilot
-**AI-powered compliance assistance | Pilot**
-
-
-### 🏨 [Yama Kaze — Resort Booking Web App](https://github.com/bisistashrestha/Hotel-Resort-Booking) · [Live Demo](https://hotel-resort-booking-66l2.vercel.app)
-
-A full-stack resort booking application built during an internship at [CloudOnHire](https://github.com/CloudOnHire).
-
-- Email-based authentication using JWTs stored in HttpOnly cookies.
-- Room availability filtering based on check-in and check-out dates.
-- Automatic reservation price calculation.
-- Trip history and cancellation rules that prevent cancellations on or after check-in.
-- Swagger UI and OpenAPI schema for API exploration.
-- Django Admin for backend management.
-
-**Stack:** `Django REST Framework` · `PostgreSQL` · `Next.js` · `Tailwind CSS` · `Render` · `Vercel`
-
-### 🧠 [Albert Einstein Chatbot](https://github.com/bisistashrestha/Albert-Einstein-Chat-Bot) · [Watch Demo](https://youtu.be/QcEt5xwcRi4)
-
-An AI chatbot that answers questions about physics, mathematics, and philosophy in a conversational style inspired by Albert Einstein.
-
-- Uses Gemini 2.5 Flash through LangChain.
-- Maintains context across multiple turns using recent conversation history.
-- Features a minimal Gradio interface with custom avatars and a clear-chat option.
-
-**Stack:** `Python` · `LangChain` · `Google Gemini 2.5 Flash` · `Gradio`
-
-### 🤖 [Todoist Task Manager Agent](https://github.com/bisistashrestha/Todoist-Task-Manager-Agent)
-
-A conversational AI agent for managing Todoist tasks using natural language.
-
-- Uses LangChain AgentExecutor to orchestrate tools that interact with the Todoist API.
-- Supports conversational task management and task retrieval.
-- Maintains conversation history for contextual interactions.
-- Uses Gemini 2.5 Flash for natural-language understanding.
-
-**Stack:** `Python` · `LangChain` · `Google Gemini 2.5 Flash` · `Todoist API`
-
-### 🍅 [Pomodoro Tools App](https://github.com/bisistashrestha/Pomodoro-Tools-App) · [Watch Demo](https://youtu.be/JJSbInN03TY)
-
-A desktop productivity application combining a Pomodoro timer, task manager, and personal notepad.
-
-- Configurable focus and break cycles with pause, resume, and automatic transitions.
-- Task management with add, edit, and delete functionality.
-- Per-user tasks and notes stored locally.
-- Session counter and time-based greetings.
-
-**Stack:** `Python` · `CustomTkinter` · `Local Storage`
-
----
-
-## 🔬 Research Interests
-
-I'm interested in research that examines not just what AI systems can do, but how they behave, where they fail, and how they can be improved.
-
-| Area | Questions I'm interested in |
-|---|---|
-| **Human vs. Machine Symmetry Detection** | How do human visual judgments of symmetry differ from computer vision models? |
-| **Bias in LLM Outputs** | How can biases in language model responses be measured, compared, and visualized? |
-| **AI Regulation & Responsible AI** | How can AI governance balance innovation, accountability, and public interest? |
-| **AI, Commercialization & Sustainability** | What are the broader societal and environmental implications of commercializing AI? |
-| **LLM Watermarking** | How can AI-generated content be identified reliably while preserving usability and robustness? |
-| **AI for Healthcare** | How can AI support medical reasoning, clinical workflows, and evidence-based decision-making? |
-
-These are areas I'm exploring for potential research projects and publications, rather than a list of completed research papers.
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bisista)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bisistashrestha)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCPQ6Xqh1wHLfcnjGkmPCXmw)
-
----
-
-*Building systems today. Asking better research questions for tomorrow.*
+<img src="assets/footer.svg" width="100%" alt="">
