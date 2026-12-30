@@ -12,9 +12,9 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://neeyamtech.com.np"><img src="assets/neeyam.webp" width="100%" alt="The Nepali word niyam, meaning rule, above three rule pages dated 2081, 2082 and 2083. The newest is ticked."></a>
+      <a href="https://neeyamtech.com.np"><img src="assets/neeyam-logo.webp" width="100%" alt="The Neeyam logo standing in front of mountains, reaching up to the sun"></a>
       <h3>Neeyam</h3>
-      <p>Software and AI from Nepal, built with two co-founders. Our product, Neeyam Rulebook, keeps each financial rule together with its date, history and source page.</p>
+      <p>Central-bank rules change. Neeyam Rulebook shows which version is in force, what came before it and the page it came from. I'm building it with two co-founders.</p>
       <p><a href="https://neeyamtech.com.np">Company site</a></p>
     </td>
     <td width="33%" valign="top">
@@ -68,4 +68,4 @@ Besides watermarking, I'm exploring these for possible research. Neither is a fi
 ![Vercel](https://img.shields.io/badge/Vercel-10213A?style=flat-square&logo=vercel&logoColor=F4C13D)
 ![Render](https://img.shields.io/badge/Render-10213A?style=flat-square&logo=render&logoColor=F4C13D)
 
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="assets/footer-climb.webp" width="100%" alt="A line climbing from 70 m to 8,848.86 m, with the words: Still climbing">
