@@ -1,11 +1,11 @@
 <a href="https://bisistashrestha.com.np"><img src="assets/banner.svg" width="100%" alt="I'm Bisista Shrestha. I'm building a company in Nepal. A dotted trail climbs from a village to Everest."></a>
 
-I co-founded Neeyam Technologies in December 2026 and study computer science at B. M. S. College of Engineering in Bengaluru, where I graduate in 2028. I build backends and AI applications.
+I co-founded Neeyam Technologies in December 2026 and study computer science at B. M. S. College of Engineering in Bengaluru, where I graduate in 2028. I build backends and AI applications, and research watermarking for LLM outputs.
 
 [![Website](https://img.shields.io/badge/Website-bisistashrestha.com.np-1B5E46?style=for-the-badge)](https://bisistashrestha.com.np)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-B8294F?style=for-the-badge)](https://www.linkedin.com/in/bisista)
 [![YouTube](https://img.shields.io/badge/YouTube-EA8A3A?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCPQ6Xqh1wHLfcnjGkmPCXmw)
-[![Email](https://img.shields.io/badge/Email-5A5F97?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbisista@gmail.com)
+[![Email](https://img.shields.io/badge/Email-5A5F97?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bisista@neeyamtech.com.np)
 
 ## What I'm working on
 
@@ -14,13 +14,14 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
     <td width="33%" valign="top">
       <a href="https://neeyamtech.com.np"><img src="assets/neeyam.webp" width="100%" alt="Drawing of a small village on green plains with mountains behind it"></a>
       <h3>Neeyam</h3>
-      <p>Software and AI from Nepal, built with two co-founders.</p>
+      <p>Software and AI from Nepal, built with two co-founders. Our product, Neeyam Rulebook, keeps each financial rule together with its date, history and source page.</p>
       <p><a href="https://neeyamtech.com.np">Company site</a></p>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/speech.webp" width="100%" alt="The Nepali greeting namaste above a sound wave">
-      <h3>Speech AI</h3>
-      <p>Research on Nepali and indigenous languages, working toward an open dataset and a benchmark.</p>
+      <a href="https://bisistashrestha.com.np/#research"><img src="assets/watermark.webp" width="100%" alt="A sentence with some of its words highlighted, as a watermark detector would see it"></a>
+      <h3>LLM watermarking</h3>
+      <p>Research on hiding a signal in a model's writing: one that readers don't notice, but a detector can find.</p>
+      <p><a href="https://bisistashrestha.com.np/#research">Try the illustration</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://lablo.vercel.app"><img src="assets/lablo.webp" width="100%" alt="Two screens from Lablo"></a>
@@ -35,18 +36,17 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Yama Kaze](https://github.com/bisistashrestha/Hotel-Resort-Booking)**<br>[Live demo](https://hotel-resort-booking-66l2.vercel.app) | Resort booking with date-based room availability, automatic pricing, trip history and cancellation rules. Built during my internship at [CloudOnHire](https://github.com/CloudOnHire). | Django REST Framework, PostgreSQL, Next.js |
+| **[Yama Kaze](https://github.com/bisistashrestha/Hotel-Resort-Booking)**<br>[Live demo](https://yamakaze.vercel.app) | Resort booking with date-based room availability, automatic pricing, trip history and cancellation rules. Built during my internship at [CloudOnHire](https://github.com/CloudOnHire). | Django REST Framework, PostgreSQL, Next.js |
 | **[Albert Einstein Chatbot](https://github.com/bisistashrestha/Albert-Einstein-Chat-Bot)**<br>[Watch demo](https://youtu.be/QcEt5xwcRi4) | Answers physics, maths and philosophy questions in Einstein's style, and remembers the recent conversation. | Python, LangChain, Gemini, Gradio |
 | **[Todoist Agent](https://github.com/bisistashrestha/Todoist-Task-Manager-Agent)** | Adds and finds Todoist tasks when you ask in plain language. | Python, LangChain, Gemini, Todoist API |
 | **[Pomodoro Tools](https://github.com/bisistashrestha/Pomodoro-Tools-App)**<br>[Watch demo](https://youtu.be/JJSbInN03TY) | A desktop focus timer with a task list and notepad for each user. | Python, CustomTkinter |
 
 ## Questions I'm exploring
 
-I'm exploring these for possible research. None of them is a finished paper yet.
+Besides watermarking, I'm exploring these for possible research. None of them is a finished paper yet.
 
 - **Symmetry:** how do people judge it differently from computer vision models?
 - **Bias in LLMs:** how can it be measured, compared and visualized?
-- **Watermarking:** can AI-generated content be identified reliably while staying usable and robust?
 - **Regulation:** how can AI rules balance innovation, accountability and public interest?
 
 ## Tools
