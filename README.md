@@ -12,7 +12,7 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://neeyamtech.com.np"><img src="assets/neeyam.webp" width="100%" alt="Drawing of a small village on green plains with mountains behind it"></a>
+      <a href="https://neeyamtech.com.np"><img src="assets/neeyam.webp" width="100%" alt="The Nepali word niyam, meaning rule, above three rule pages dated 2081, 2082 and 2083. The newest is ticked."></a>
       <h3>Neeyam</h3>
       <p>Software and AI from Nepal, built with two co-founders. Our product, Neeyam Rulebook, keeps each financial rule together with its date, history and source page.</p>
       <p><a href="https://neeyamtech.com.np">Company site</a></p>
@@ -27,7 +27,7 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
       <a href="https://lablo.vercel.app"><img src="assets/lablo.webp" width="100%" alt="Two screens from Lablo"></a>
       <h3>Lablo</h3>
       <p>Code, a walkthrough and viva questions for engineering lab practicals.</p>
-      <p><a href="https://lablo.vercel.app">Open Lablo</a> or <a href="https://github.com/bisistashrestha/Lablo">see the code</a></p>
+      <p><a href="https://lablo.vercel.app">Open Lablo</a></p>
     </td>
   </tr>
 </table>
@@ -43,10 +43,9 @@ I co-founded Neeyam Technologies in December 2026 and study computer science at 
 
 ## Questions I'm exploring
 
-Besides watermarking, I'm exploring these for possible research. None of them is a finished paper yet.
+Besides watermarking, I'm exploring these for possible research. Neither is a finished paper yet.
 
 - **Symmetry:** how do people judge it differently from computer vision models?
-- **Bias in LLMs:** how can it be measured, compared and visualized?
 - **Regulation:** how can AI rules balance innovation, accountability and public interest?
 
 ## Tools
