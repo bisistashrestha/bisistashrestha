@@ -48,7 +48,6 @@ I'm exploring these for possible research. None of them is a finished paper yet.
 - **Bias in LLMs:** how can it be measured, compared and visualized?
 - **Watermarking:** can AI-generated content be identified reliably while staying usable and robust?
 - **Regulation:** how can AI rules balance innovation, accountability and public interest?
-- **Commercialization:** what does commercializing AI mean for society and the environment?
 
 ## Tools
 
@@ -69,7 +68,5 @@ I'm exploring these for possible research. None of them is a finished paper yet.
 ![Postman](https://img.shields.io/badge/Postman-10213A?style=flat-square&logo=postman&logoColor=F4C13D)
 ![Vercel](https://img.shields.io/badge/Vercel-10213A?style=flat-square&logo=vercel&logoColor=F4C13D)
 ![Render](https://img.shields.io/badge/Render-10213A?style=flat-square&logo=render&logoColor=F4C13D)
-
-Currently getting better at data structures and algorithms in C++.
 
 <img src="assets/footer.svg" width="100%" alt="">
